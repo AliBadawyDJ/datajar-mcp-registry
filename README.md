@@ -1,5 +1,7 @@
 # Datajar MCP
 
+[![mcptry](https://mcptry.com/badge/co.datajar/mcp)](https://mcptry.com/servers/co.datajar/mcp)
+
 Remote MCP server that connects your AI (Claude, ChatGPT, Codex and others) to your ad accounts, stores and analytics: Meta Ads, Google Ads, TikTok, Snapchat, X, LinkedIn, GA4, Search Console, Shopify, Salla and more.
 
 - Website: https://mcp.datajar.co
